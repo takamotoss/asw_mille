@@ -1,0 +1,22 @@
+{
+    "scope": "ALL",
+    "desktop": {
+        "js": [
+            "https://cdn.jsdelivr.net/npm/dayjs@1/dayjs.min.js",
+            "https://cdn.jsdelivr.net/npm/chart.js",
+            "https://js.cybozu.com/kintone-rest-api-client/5.7.1/KintoneRestAPIClient.js",
+            "https://unpkg.com/kintone-ui-component/umd/kuc.min.js",
+            "https://unpkg.com/gridjs/dist/gridjs.umd.js",
+            "https://js.cybozu.com/sweetalert2/v11.26.3/sweetalert2.min.js",
+            "timeline.js"
+        ],
+        "css": [
+            "https://unpkg.com/gridjs/dist/theme/mermaid.min.css",
+            "https://js.cybozu.com/sweetalert2/v11.26.3/sweetalert2.min.css"
+        ]
+    },
+    "mobile": {
+        "js": [],
+        "css": []
+    }
+}

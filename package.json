@@ -1,0 +1,12 @@
+{
+  "name": "asw_timeline",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "update": "cli-kintone customize apply --base-url https://t-hirota-dental.cybozu.com --username t.hirota.dental@gmail.com --password aswm8342 --app 81 --input customize-manifest.json --yes"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
